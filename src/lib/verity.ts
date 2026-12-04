@@ -211,7 +211,7 @@ function shuffleShapes(): [Shape, Shape, Shape] {
   const shapes: [Shape, Shape, Shape] = [...SHAPES];
   for (const index of STATUES) {
     const remaining = SHAPES.length - index;
-    // eslint-disable-next-line sonarjs/pseudo-random -- Practice variety needs no cryptographic randomness.
+    // Practice variety needs no cryptographic randomness.
     const other = (index + Math.floor(Math.random() * remaining)) as Statue;
     [shapes[index], shapes[other]] = [shapes[other], shapes[index]];
   }
