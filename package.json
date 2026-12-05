@@ -52,9 +52,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@commitlint/cz-commitlint": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/cz-commitlint": "21.3.0",
     "@playwright/test": "1.65.1",
     "@testing-library/react": "16.3.3",
     "@types/node": "24.19.4",
