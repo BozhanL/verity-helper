@@ -42,7 +42,7 @@
     "npm": "^11.20"
   },
   "dependencies": {
-    "@astrojs/react": "7.1.9",
+    "@astrojs/react": "7.1.10",
     "@radix-ui/react-radio-group": "1.5.4",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.14",
